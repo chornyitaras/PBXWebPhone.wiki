@@ -1,10 +1,10 @@
-## Configure Web phone URL
+#### Configure Web phone URL
    * In vicidial ADMINISTRATION page change Admin->System Settings->Webphone URL: to PBXWebPhone/index.php
 
-## Enable Web phone in phone config
+#### Enable Web phone in phone config
    * In vicidial ADMINISTRATION page change Admin->Phones->"Set As Webphone" to "Y"
 
-## Add ssl configuration to phone config
+#### Add ssl configuration to phone config
    * In vicidial ADMINISTRATION page go to Admin->Phones
    * Select Template ID:  SIP_generic 
    * Add following config to Conf Override:
@@ -23,6 +23,6 @@
     ````
     **NOTE:** Change /patch/to/your/*.pem to correct path on your server
 
-## Press Submit
+#### Press Submit
 
 
