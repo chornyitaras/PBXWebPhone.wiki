@@ -15,6 +15,7 @@
         icesupport=yes
         avpf=yes
         nat=comedia
+        directmedia=no 
         dtlsenable=yes
         dtlsverify=no 
         dtlscertfile=/patch/to/your/cert.pem  
