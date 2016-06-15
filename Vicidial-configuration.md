@@ -11,7 +11,7 @@
    
     ````ini
         avpf=yes
-        encription=yes
+        encryption=yes
         icesupport=yes
         avpf=yes
         nat=comedia
