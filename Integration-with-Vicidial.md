@@ -1,0 +1,1 @@
+Here will be information about integration PBXWebPhone integration with vicidial.
