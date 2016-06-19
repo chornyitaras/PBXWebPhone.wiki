@@ -1,6 +1,9 @@
 #### Configure Web phone URL
    * In vicidial ADMINISTRATION page change Admin->System Settings->Webphone URL: to PBXWebPhone/index.php
 
+#### Specify Web Socket URL:
+  * Admin->Servers->\<Dialler server\>-> Web Socket URL: to "wss://\<server domain name\>:8089/ws"
+
 #### Enable Web phone in phone config
    * In vicidial ADMINISTRATION page change Admin->Phones->"Set As Webphone" to "Y"
 
@@ -24,6 +27,6 @@
     ````
     **NOTE:** Change /patch/to/your/*.pem to correct path on your server
 
-#### Press Submit
+
 
 
