@@ -22,7 +22,7 @@
    * Add followinf lines
 
     ```` ini
-    realm=<you domain name>
+    realm=<your domain name>
     transport=udp,ws,wss
     avpf=yes
     srvlookup=yes
