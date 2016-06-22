@@ -21,7 +21,7 @@
         directmedia=no 
         dtlsenable=yes
         dtlsverify=no 
-        dtlscertfile=/patch/to/your/cert.pem  
+        dtlscertfile=/path/to/your/cert.pem  
         dtlsprivatekey=/path/to/your/privkey.pem  
         dtlssetup=actpass 
     ````
