@@ -16,16 +16,14 @@
     tlscertfile=/path/to/your/certificate.pem  ; path to the certificate file (*.pem) only.
     tlsprivatekey=/path/to/your/privkey.pem    ; path to private key file (*.pem) only.
     ````
-    
+
 # Configure chan_sip
 ## 1.Open /etc/asterisk/sip.conf
-   * Add followinf lines
+   * Add following lines
 
-    ```` ini
+   ```` ini
     realm=<your domain name>
     transport=udp,ws,wss
     avpf=yes
     srvlookup=yes
-    ````
-
-    
+   ````
